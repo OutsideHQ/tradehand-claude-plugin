@@ -31,4 +31,4 @@ This directory is the public Claude plugin package (`tradehand` 0.1.0). Install 
 - Homepage: [tradehand.com/developers](https://tradehand.com/developers)
 - Repository: [github.com/Humanleap/tradehand-claude-plugin](https://github.com/Humanleap/tradehand-claude-plugin)
 - License: MIT
-- Author: Outside HQ LTD
+- Author: Tradehand
