@@ -12,4 +12,4 @@ Use Tradehand MCP at `https://tradehand.com/api/mcp` over Streamable HTTP.
 - Booking a fixed-price service: `prepare_booking`, then `confirm_booking` with its `revision` as `expectedRevision`. The first call returns the live total; repeat with that `confirmedTotalAmount` only after the customer says yes.
 - Prices, times and assignment come from tool results. Never invent them or treat `confirmed: true` as authority. A payment link is never payment; report paid only when `get_job` says so.
 - Missing backend config is `service_unavailable`, not an empty job list.
-- Do not start checkout, deposits or refunds: `get_payment_link` is not used in Claude.
+- `confirm_booking` returns a payment link: give it to the customer. Do not call `get_payment_link`, and never start deposits or refunds.

@@ -1,10 +1,10 @@
 {
   "name": "tradehand",
   "displayName": "Tradehand",
-  "version": "0.1.0",
-  "description": "Browse and book local tradespeople in the UK. Find profiles and services, prepare a quote or booking review, then confirm on Tradehand.",
+  "version": "0.2.0",
+  "description": "Find UK tradespeople on Tradehand, message them, get a quote and book a visit.",
   "author": {
-    "name": "Tradehand",
+    "name": "Outside HQ LTD",
     "email": "support@tradehand.com",
     "url": "https://tradehand.com"
   },
