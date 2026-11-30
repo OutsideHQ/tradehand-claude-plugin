@@ -1,7 +1,7 @@
 {
   "name": "tradehand",
-  "version": "0.1.0",
-  "description": "Browse and book local tradespeople in the UK.",
+  "version": "0.2.0",
+  "description": "Find UK tradespeople on Tradehand, message them, get a quote and book a visit.",
   "mcpServers": {
     "tradehand": {
       "httpUrl": "https://tradehand.com/api/mcp"
